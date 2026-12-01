@@ -43,8 +43,8 @@ const CYCLE = {
       ['rowwide', '3x8@52.5 2:30', 'Charge par main.'],
       ['rowclose1', '3x8@70 2:30', 'Charge par main. Machine Technogym ou tirage horizontal.'],
       ['latpoulie1', '3x10@11.25 1:30'],
-      ['ham', '3x8@24 2:00'],
-      ['curlseat', '3x8@18 2:00']
+      ['ham', '3x8@24 2:00', 'Facultatif (biceps).'],
+      ['curlseat', '3x8@18 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's3', name: 'S3 Legs lourd', items: [
       ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x6@80 3:00 / w 1x5@100 3:00 / w 1x3@120 3:00 / 3x5@130 3:30 / 1x5@100 3:00', 'Dernière série : back-off à 100 kg. Note le RIR de la 3e série à 130.'],
@@ -61,7 +61,7 @@ const CYCLE = {
       ['rowwide', '3x8@52.5 2:30', 'Charge par main.'],
       ['latpoulie1', '3x10-12@11.25 1:30'],
       ['tri1', '3x8-10@15 2:30', 'Extension verticale à la poignée, une main.'],
-      ['curlseat', '3x8@18 2:00']
+      ['curlseat', '3x8@18 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's5', name: 'S5 Lower (bas du corps)', items: [
       ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 5x5@120 3:00', 'RIR réel 4 en semaine 1 à 115 kg : +5 kg.'],
