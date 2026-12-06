@@ -6,11 +6,11 @@
    Une fourchette (6-8 reps, 40-45 kg) oblige à saisir la valeur réelle.
    EMOM : { emom: minutes, reps: répétitions par minute }. */
 const CYCLE = {
-  id: 'm2s2',
-  title: 'Méso 2 · Semaine 2',
-  from: '2026-11-30',
-  to: '2026-12-06',
-  note: 'RIR visé 2 sur les séries lourdes. 5 séances : Push, Pull, Legs, Upper, Lower, dans l\'ordre. Note le RIR de la dernière série du mouvement principal, et pour les tractions la qualité des reps (nette, limite, non validée). Accessoires : 3 séries.',
+  id: 'm2s3',
+  title: 'Méso 2 · Semaine 3',
+  from: '2026-12-07',
+  to: '2026-12-13',
+  note: 'RIR visé 1 sur les séries lourdes. 5 séances : Push, Pull, Legs, Upper, Lower, dans l\'ordre (tu peux en lancer une autre en touchant sa ligne). Upper et Lower n\'ont pas été faits en semaine 2 : leurs charges sont celles prévues alors. Accessoires : on garde les charges réellement tenues, on ne monte que si le haut de la fourchette est atteint sur toutes les séries. Note le RIR de la dernière série du mouvement principal, et pour les tractions la qualité des reps (nette, limite, non validée) et si tu as pris de l\'élan.',
   // Exercices du plan absents de la bibliothèque (même format que DEF_EX dans app.js)
   exercises: [
     ['cleanpress', 'Clean press', 'Épaules', 'Triceps,Dos', 'B', 'load', 6, 8, 2.5, 150, 1],
@@ -30,46 +30,46 @@ const CYCLE = {
   ],
   sessions: [
     { id: 's1', name: 'S1 Push lourd', items: [
-      ['dips', 'w 1x10@0 2:00 / w 1x5@20 2:00 / w 1x3@40 2:30 / w 1x1@50 3:00 / 3x5@62.5 4:00', 'Même charge que la semaine 1 (RIR réel 1), une rep de plus par série.'],
-      ['cleanpress', 'w 1x6@20 1:00 / 3x7@40 2:30', 'Progression : +1 rep par semaine jusqu\'à 3x8, puis on monte la charge.'],
+      ['dips', 'w 1x10@0 2:00 / w 1x5@20 2:00 / w 1x3@40 2:30 / w 1x1@50 3:00 / 3x5@62.5 4:00', 'Même charge que la semaine 2 : 3x5 propres (profondeur 90°), dips en premier, avant tout travail d\'épaules.'],
+      ['cleanpress', 'w 1x6@20 1:00 / 3x8@40 2:30', 'Tu as fait 3x7 à RIR 2 : une rep de plus. À 3x8 propres, on monte la charge.'],
       ['devhalt', '3x6-8@44 2:30', 'Passe à 46 kg quand tu fais 3x8.'],
       ['pecpoulie', '3x10-12@12.5 2:30'],
       ['latpoulie1', '3x12@10 1:30']
     ] },
     { id: 's2', name: 'S2 Pull lourd', items: [
-      ['pull', 'w 1x10@0 1:30 / w 1x5@12.5 2:00 / w 1x3@17.5 2:30 / w 1x1@22.5 3:00 / 3x5@26.25 3:30', 'Plan : 26,25 puis 27,5 kg. Reps : nette, limite (menton à niveau, validée) ou non validée : note les limites.'],
+      ['pull', 'w 1x10@0 1:30 / w 1x5@12.5 2:00 / w 1x3@17.5 2:30 / w 1x1@22.5 3:00 / 3x5@26.5 3:30', 'Même charge que la semaine 2 (charge réellement tenue). Reps : nette, limite ou non validée ; note aussi si tu as pris de l\'élan.'],
       ['emompull', { emom: 10, reps: 5 }, 'Au poids du corps.'],
       ['cleanpress', 'w 1x6@20 1:00 / 3x7@40 2:30'],
-      ['rowwide', '3x8@52.5 2:30', 'Charge par main.'],
+      ['rowwide', '3x8@50 2:30', 'Charge par main. Tu as tenu 50, 50 puis 52,5 : on garde 50 ; passe à 52,5 quand les 3 séries sont propres à 8.'],
       ['rowclose1', '3x8@70 2:30', 'Charge par main. Machine Technogym ou tirage horizontal.'],
-      ['latpoulie1', '3x10@11.25 1:30'],
+      ['latpoulie1', '3x10-12@10 1:30', 'Tu as tenu 12, 12, 10 à 10 kg : monte à 11,25 quand tu fais 3x12.'],
       ['ham', '3x8@24 2:00', 'Facultatif (biceps).'],
-      ['curlseat', '3x8@18 2:00', 'Facultatif (biceps).']
+      ['curlseat', '3x8@16 2:00', 'Facultatif (biceps). 16 kg tenu en semaine 2 (8, 8, 6).']
     ] },
     { id: 's3', name: 'S3 Legs lourd', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x6@80 3:00 / w 1x5@100 3:00 / w 1x3@120 3:00 / 3x5@130 3:30 / 1x5@100 3:00', 'Dernière série : back-off à 100 kg. Note le RIR de la 3e série à 130.'],
-      ['lcurl1', '3x6-8@22.5 2:30'],
-      ['legext1', '3x8-10@45 2:30', 'Douleur externe du quadriceps le 27/11 : garde 45 kg, ne monte pas ; si elle revient, baisse à 40.'],
-      ['abdstand', '3x8@65 2:00'],
-      ['crunchpoulie', '3x12-15@40 2:00']
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x6@80 3:00 / w 1x5@100 3:00 / w 1x3@120 3:00 / 3x5@135 3:30 / 1x5@100 3:00', 'Dernière série : back-off à 100 kg. Note le RIR de la 3e série à 135. La montée à 120 reste à 3 reps.'],
+      ['lcurl1', '3x6-8@22.5 2:30', 'Tu as fait 8, 8 à 22,5 (RIR 0) : garde 22,5 jusqu\'à 3x8.'],
+      ['legext1', '3x10-12@45 2:30', 'Tu as fait 12, 10, 10 à 45 (RIR 5) sans douleur : on monte les reps, pas la charge. Si la douleur externe revient, baisse à 40.'],
+      ['abdstand', '3x8@60 2:00', '65 kg seulement si la machine le permet.'],
+      ['crunchpoulie', '3x12-15@40 2:00', 'Tu as fait 15, 13, 12 à 40 : garde 40.']
     ] },
     { id: 's4', name: 'S4 Upper (haut du corps)', items: [
-      ['pull', 'w 1x10@0 1:30 / w 1x5@10 2:00 / w 1x3@15 2:30 / 4x6@22.5 3:00', 'Même charge que la semaine 1. Note les reps limites.'],
+      ['pull', 'w 1x10@0 1:30 / w 1x5@10 2:00 / w 1x3@15 2:30 / 4x6@22.5 3:00', 'Prévu en semaine 2, jamais fait : charge de la semaine 1. Note les reps limites.'],
       ['emompull', { emom: 10, reps: 5 }, 'Au poids du corps.'],
       ['dips', 'w 1x10@0 1:30 / w 1x5@20 2:00 / w 1x3@30 2:30 / 4x9@42.5 3:00', 'Les dips avant le clean press : épaules.'],
       ['cleanpress', 'w 1x6@20 1:00 / 2x7@40 2:30'],
-      ['rowwide', '3x8@52.5 2:30', 'Charge par main.'],
-      ['latpoulie1', '3x10-12@11.25 1:30'],
+      ['rowwide', '3x8@50 2:30', 'Charge par main.'],
+      ['latpoulie1', '3x10-12@10 1:30'],
       ['tri1', '3x8-10@15 2:30', 'Extension verticale à la poignée, une main.'],
-      ['curlseat', '3x8@18 2:00', 'Facultatif (biceps).']
+      ['curlseat', '3x8@16 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's5', name: 'S5 Lower (bas du corps)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 5x5@120 3:00', 'RIR réel 4 en semaine 1 à 115 kg : +5 kg.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 5x5@120 3:00', 'RIR réel 4 en semaine 1 à 115 kg : +5 kg (prévu en semaine 2, jamais fait).'],
       ['abdstand', '3x8@60 2:00', 'Remplace le hip thrust, retiré le 27/11.'],
       ['lcurl1', '3x8@17.5 2:30'],
-      ['legext1', '3x8-10@45 2:30', 'Douleur externe du quadriceps le 27/11 : garde 45 kg, ne monte pas.'],
+      ['legext1', '3x10-12@45 2:30', 'On monte les reps, pas la charge.'],
       ['crunchpoulie', '3x12-15@35 2:00'],
-      ['latpoulie1', '3x10@11.25 1:30']
+      ['latpoulie1', '3x10@10 1:30']
     ] }
   ]
 };
