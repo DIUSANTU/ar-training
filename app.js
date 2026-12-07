@@ -346,7 +346,7 @@ DEF_EX.push(...[
 ].map(mkEx));
 // Programme du cycle (cycle.js) : absent = l'appli fonctionne en mode libre seul
 const CYC = typeof CYCLE !== 'undefined' ? CYCLE : null;
-const VER = '06/12 n°26';
+const VER = '07/12 n°27';
 const DEF_TPL = [
   ['push', 'Push', ['bench', 'ohp', 'incl', 'lat', 'dips', 'tri']],
   ['pull', 'Pull', ['pull', 'row', 'pdown', 'face', 'curl', 'ham']],
@@ -1425,7 +1425,7 @@ document.addEventListener('click', ev => {
     case 'cstart': closeSheet(); startCycle(d.id); return;
     case 'cview': cycleSheet(d.id); return;
     case 'cics': cycIcs(); return;
-    case 'emom-go': A.emom = { i, start: Date.now() }; emomM = -1; emomW = -1; stopRest(); save(); renderCard(i); tick(); return;
+    case 'emom-go': warmStop(A); A.emom ={ i, start: Date.now() }; emomM = -1; emomW = -1; stopRest(); save(); renderCard(i); tick(); return;
     case 'emom-stop': A.emom = null; save(); renderCard(i); return;
     case 'emin': {
       const s = A.entries[i].sets[j];
@@ -1517,6 +1517,7 @@ document.addEventListener('click', ev => {
         else { if (!has(s.reps) && has(p.reps)) s.reps = String(p.reps); if (!num(s.reps)) return toast('Indique les répétitions'); }
         if (e.type === 'load' && !has(s.kg)) return toast('Indique la charge');
         s.done = true; checkPR(i, j);
+        if (!A.editOf && A.warm && A.warm.start && s.t !== 'w') { warmStop(A); save(); render(); toast('Échauffement arrêté : ' + mmss(warmSec(A))); } // règle : la 1re série de travail arrête le chrono d'échauffement oublié
         if (!A.editOf) { // chronométrage : repos prévu avant cette série, temps écoulé depuis la précédente, délai après la fin du repos
           const now = Date.now();
           s.at = now;
