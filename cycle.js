@@ -47,7 +47,7 @@ const CYCLE = {
       ['curlseat', '2x8@16 2:00', 'Facultatif (biceps). Plafond voulu à 16 kg.']
     ] },
     { id: 's3', name: 'S3 Legs (décharge)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x5@80 2:30 / w 1x3@100 3:00 / 2x5@120 3:30', 'Décharge : 120 kg. Note le RIR de la 2e série.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x5@80 2:30 / 3x5@100 3:00', 'Reprise après 2 semaines sans squat (dernier : 130x5 le 02/12) : 100 kg, 3 séries, RIR 3 ou plus. Note le RIR de la 3e série. On remonte la semaine suivante selon les sensations.'],
       ['lcurl1', '2x6-8@22.5 2:30'],
       ['legext1', '2x10-12@45 2:30', 'Si la douleur externe du quadriceps revient, baisse à 40.'],
       ['abdstand', '2x8@60 2:00'],
@@ -64,7 +64,7 @@ const CYCLE = {
       ['curlseat', '2x8@16 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's5', name: 'S5 Lower (décharge)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 3x5@110 3:00', 'Décharge : 110 kg, 3 séries.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 3x5@105 3:00', 'Reprise : 105 kg, 3 séries. Redescends à 100 si la S3 a été difficile.'],
       ['abdstand', '2x8@60 2:00'],
       ['lcurl1', '2x8@17.5 2:30'],
       ['legext1', '2x10-12@45 2:30'],
