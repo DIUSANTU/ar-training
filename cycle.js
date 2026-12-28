@@ -30,7 +30,7 @@ const CYCLE = {
   ],
   sessions: [
     { id: 's1', name: 'S1 Legs (reprise)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x5@80 2:30 / w 1x3@100 3:00 / 3x5@120 3:30', '120 kg comme le 17/12. Si c\'est lourd au point de ne pas garder 2 répétitions en réserve, baisse à 110.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:30 / w 1x2@100 2:30 / 3x5@110 3:00', 'Reprise : 110 kg. Garde au moins 2 répétitions en réserve, sinon baisse à 100. Note le RIR de la 3e série.'],
       ['lcurl1', '3x6-8@22.5 2:30'],
       ['legext1', '3x10-12@45 2:30', 'Si la douleur externe du quadriceps revient, baisse à 40.'],
       ['abdstand', '3x8@60 2:00'],
@@ -64,7 +64,7 @@ const CYCLE = {
       ['curlseat', '3x8@16 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's5', name: 'S5 Lower (reprise)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x3@100 2:30 / 4x5@110 3:00', 'Redescends à 105 si la S1 a été difficile.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x2@90 2:00 / 4x5@100 3:00', 'Redescends à 95 si la S1 a été difficile.'],
       ['abdstand', '3x8@60 2:00'],
       ['lcurl1', '3x8@17.5 2:30'],
       ['legext1', '3x10-12@45 2:30'],
