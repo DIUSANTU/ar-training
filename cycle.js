@@ -64,7 +64,7 @@ const CYCLE = {
       ['curlseat', '3x8@16 2:00', 'Facultatif (biceps).']
     ] },
     { id: 's5', name: 'S5 Lower (reprise)', items: [
-      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x2@90 2:00 / 4x5@100 3:00', 'Redescends à 95 si la S1 a été difficile.'],
+      ['squat', 'w 1x8@0 1:00 / w 1x6@60 1:30 / w 1x4@80 2:00 / w 1x2@100 2:30 / 4x5@110 3:00', 'Redescends à 100 si les jambes sont encore raides.'],
       ['abdstand', '3x8@60 2:00'],
       ['lcurl1', '3x8@17.5 2:30'],
       ['legext1', '3x10-12@45 2:30'],
